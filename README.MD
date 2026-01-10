@@ -3,3 +3,4 @@
 ## Add Sources
 - Video with Subtitles
 - Repository zip
+- Resave with autoload
